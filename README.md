@@ -103,4 +103,4 @@ This tutorial is prepared using MATLAB's Live Scripts (.mlx). Subtopics are:
 
 
 All questions related to each week's content or activity will be directed to
-Devin Austin (austid@udel.edu) or Jinseok Oh (joh@chla.usc.edu)
+Devin Austin (austid@udel.edu) or Jinseok Oh (jinseok.oh@pm.me)
